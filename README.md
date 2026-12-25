@@ -2,7 +2,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nithin-2707"><img src="https://www.gitskins.com/api/section/hero?username=nithin-2707&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186323948%3Fu%3D59994fe33ba656cfd3f65bd0a555ddf5a71444d9%26v%3D4" alt="nithin-2707 hero visual" /></a>
 </p>
 
-<p align="center"><b>Software Engineering · AI &amp; Full-Stack Development</b><br/>I build web applications and AI-assisted workflows, connecting thoughtful interfaces with practical backend systems and LLM integrations.</p>
+<p align="center"><b>Software Engineering · AI &amp; Full-Stack Development</b><br/>I build web applications and AI workflows, connecting thoughtful interfaces with practical backend systems and LLM integrations.</p>
 
 <p align="center"><a href="https://www.linkedin.com/in/nithin-gandrathi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://nithingandrathiportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Explore-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a></p>
 
@@ -10,7 +10,7 @@
 <summary><b>📌 Top projects</b></summary>
 <br/>
 
-**[FlowPilot](https://github.com/nithin-2707/flowpilot)** — A lead-qualification app with a 24-node deterministic flow and Gemini-assisted rephrasing, classification and entity extraction. React, Vite and Express.
+**[FlowPilot](https://github.com/nithin-2707/flowpilot)** — A lead-qualification app with a 24-node deterministic flow and rephrasing, classification and entity extraction. React, Vite and Express.
 
 **[ATScribe](https://github.com/nithin-2707/atscribe-ai-resume-analyzer)** — An AI resume analysis platform with student and recruiter modes, PDF parsing, job-description matching and preparation tools. React, Node.js, Express, MongoDB and Groq.
 
