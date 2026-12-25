@@ -4,7 +4,7 @@
 
 I build web applications and AI-assisted workflows, connecting thoughtful interfaces with practical backend systems and LLM integrations.
 
-[LinkedIn](https://www.linkedin.com/in/nithin-gandrathi/) · [Portfolio repository](https://github.com/nithin-2707/Portfolio)
+[LinkedIn](https://www.linkedin.com/in/nithin-gandrathi/) · [Portfolio](https://nithingandrathiportfolio.vercel.app)
 
 ## Selected work
 
